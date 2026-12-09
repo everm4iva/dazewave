@@ -1,0 +1,31 @@
+Starl has a lot of.. complains and worries. From strangers, from friends.. from myself too.
+Of course, people demand more and more.. part of me knew most of them were like that, but some were genuinely helpful, some made me think "why didn't i do this sooner".
+The latest update being developed on my computer was postponed due to.. lots of stuff, the work kept accumulating and the "first do this, then this" task was swallowing me alive.
+That's an expected stage on any project. I paused it, didn't end it. Focused on other things meanwhile-
+
+What does this have to do with the daze project?
+Starl is a loved music project, the weak parts are going to be eradicated.
+It was made to be "for the people with the people", i was the only one behind it, i am not complaining- but glad, i am happy for ever doing such thing.
+This time, imma try do it personally + a bit with people. Deliver little control bits of progress, not the whole code and updates at once.
+This way updated don't feel like a burden and the weak points can be shared or discussed-
+
+Start relied on servers, the client was the canvas, the server was the artist. Without one another, useless.
+Of course, there is "offline", but how you get content cached if you never fetched something.
+Daze is different, every single part of the server is going to be in the same app. Client and server will be the same.
+
+The design also will be different, the starl design was kinda okay, loads of people loved it, i loved it too- was fun to make.
+but the design was not that expandable, i could make themes, more settings.. kinda played my cards wrong on that one.
+In daze, im going to make everything more.. ANIMATED AND COLORFUL! Cuz now im really into contrast/saturation stuff + fluid animations.
+Took a few weeks to study and develop a new design language that merges starl + my personal website + a few spices. It already looks amazing and i see potential.
+
+About the development state?
+slow and steady. Usually in my projects i get a little frisky with AI tools, that means- too much, too little, nothing, half-vibecoded. I do have boundaries, im developing habits.
+This time: controlled. Made three long ass files explaining EVERYTHING! Rules, code rules, desired structure, syntax, usual-complexity. Documentation, plan, comments. provided example files.
+Design? Also that, created design folders explaining how i usually do stuff, what limits.. how is coded- screenshots everything.
+Not to code for me, not to be enslaved- to understand what i am doing and what i am.
+Like explaining to a stranger who has very mixed cultures and does a messy job how i do things instead of assuming.
+
+When im tired of backend job, i pause and do some front-end. When tired of both, i do something else and chill. Touch grass, skate, typeshi.
+Anyway, if you're up to see those "controlled" pieces i make public, check out the other file in this repo "public-reports.txt".
+
+Cya!
