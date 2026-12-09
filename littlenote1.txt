@@ -26,6 +26,6 @@ Not to code for me, not to be enslaved- to understand what i am doing and what i
 Like explaining to a stranger who has very mixed cultures and does a messy job how i do things instead of assuming.
 
 When im tired of backend job, i pause and do some front-end. When tired of both, i do something else and chill. Touch grass, skate, typeshi.
-Anyway, if you're up to see those "controlled" pieces i make public, check out the other file in this repo "public-reports.txt".
+Anyway, if you're up to see those "controlled" pieces i make public, check out the other file in this repo "public-reports.md".
 
 Cya!
